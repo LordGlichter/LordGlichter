@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Neil Pawar — Circuits, code, and everything between.</title>
+<desc id="desc">A dark engineering themed header with mint circuit traces, amber details, and a radar diagram.</desc>
+<defs>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#20323b" stroke-width="1"/></pattern>
+<linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#58dfbd" stop-opacity="0"/><stop offset="1" stop-color="#58dfbd" stop-opacity=".22"/></linearGradient>
+</defs>
+<rect width="1200" height="330" rx="12" fill="#101c24"/>
+<rect x="760" width="440" height="330" fill="url(#grid)"/>
+<path d="M0 0h6v330H0z" fill="#5fe1bd"/>
+<g fill="none" stroke="#5fe1bd" opacity=".25" stroke-width="2">
+<path d="M30 280h120l24-24h120m-264 40h150l25-25h160M665 65h80l25 25h60m-155 32h55l32 32h50"/>
+<circle cx="294" cy="256" r="4"/><circle cx="365" cy="271" r="4"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="55" y="56" fill="#65e4c2" font-size="15" letter-spacing="3">LORDGLICHTER / ENGINEERING NOTES</text>
+<text x="52" y="132" fill="#eef5f7" font-size="65" font-weight="700">Neil Pawar</text>
+<text x="55" y="179" fill="#afc1cb" font-size="25">Circuits, code, and everything between.</text>
+<text x="55" y="226" fill="#e8b96b" font-size="16" letter-spacing="1">ELECTRICAL ENGINEERING · KETTERING UNIVERSITY</text>
+</g>
+<g transform="translate(1000 161)">
+<g fill="none" stroke="#5fe1bd" stroke-width="1.5"><circle r="110" opacity=".45"/><circle r="77" opacity=".3"/><circle r="42" opacity=".3"/><path d="M-126 0h252M0-126v252" opacity=".3"/></g>
+<path d="M0 0L0-110A110 110 0 0 1 95-55Z" fill="url(#sweep)"/>
+<path d="M0 0l95-55" stroke="#65e4c2" stroke-width="2"/>
+<circle cx="57" cy="-33" r="5" fill="#edbb6e"/><circle cx="-39" cy="55" r="3" fill="#65e4c2"/>
+<circle r="4" fill="#e7f6f2"/>
+</g>
+<text x="1080" y="309" fill="#79929e" font-family="monospace" font-size="12" text-anchor="end">BUILD / TEST / REFINE</text>
+</svg>

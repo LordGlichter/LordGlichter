@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Neil Pawar</title>
+  <desc id="desc">Electrical Engineering, Hardware, Software. A purple gradient banner with layered waves.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#a39ab1"/><stop offset="1" stop-color="#665395"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h1200v200q-280-42-600-3T0 195Z"/>
+  <path fill="#9a86c4" opacity=".45" d="M0 175q280 65 600 17t600-17v39q-300-55-600-12T0 195Z"/>
+  <path fill="#493b69" opacity=".65" d="M0 195q310 43 600 6t600-26v48q-300-57-600-21T0 195Z"/>
+  <text x="600" y="105" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700">Neil Pawar</text>
+  <text x="600" y="154" text-anchor="middle" fill="#faf7ff" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">Electrical Engineering · Hardware · Software</text>
+</svg>
